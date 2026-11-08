@@ -6,7 +6,7 @@ I'm a Computer Science student at Georgia Southern University. I build projects 
 
 ### [Flight Diagnostics Workbench](https://github.com/Kato-MT/Aviation-Dashboard-Project)
 
-This is a browser-based project I built to work with synthetic flight telemetry. It can load CSV, JSON, a built-in demo stream, or WebSocket data, then validate the records, run repeatable checks, and compare a baseline run with a candidate run.
+Validate synthetic flight telemetry, trace findings to evidence, and compare baseline and candidate runs in the browser.
 
 - TypeScript and Python
 - CI, CodeQL, unit, browser, and accessibility tests
