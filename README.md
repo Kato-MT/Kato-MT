@@ -1,6 +1,6 @@
 # Hey, I'm Kato
 
-I'm a Computer Science student at Georgia Southern University. I build projects around data, AI/ML, cybersecurity, and aerospace.
+I'm a Computer Science student at Georgia Southern University. I build projects around data and AI/ML!
 
 ## Featured project
 
