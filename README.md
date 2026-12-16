@@ -16,7 +16,7 @@ Validate synthetic flight telemetry, trace findings to evidence, and compare bas
 
 ## Interests
 
-Software engineering, applied AI/ML, cybersecurity, and aerospace software.
+Software engineering, applied AI/ML, and Data
 
 ## Tools I use
 
